@@ -18,6 +18,19 @@ cat some-feed.xml | feed2urls
 
 If an item/entry does not have a URL, `feed2urls` will skip it and print a warning to standard error.
 
+## Installation
+
+To install `feed2urls`, you need to have `cargo` installed.
+If you don't have `cargo` installed, you can install it by following the
+instructions at
+<https://doc.rust-lang.org/cargo/getting-started/installation.html>.
+
+After you have `cargo` installed, you can install `feed2urls` by running the
+following command:
+```sh
+cargo install feed2urls
+```
+
 ## License
 
 ```plaintext
