@@ -1,6 +1,6 @@
 [package]
 name = "feed2urls"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 license = "Unlicense"
 description = "Extract item URLs from RSS or Atom feeds"
