@@ -45,11 +45,12 @@ fn run() -> Result<(), Cow<'static, str>> {
         if namespace.uri() == "http://www.w3.org/2005/Atom" {
             if root_elem.has_tag_name("feed") {
                 atom_feed = true;
-            } else if root_elem.has_tag_name("rss") {
-                rss_feed = true;
             }
             break;
         }
+    }
+    if root_elem.has_tag_name("rss") {
+        rss_feed = true;
     }
     assert!(!(atom_feed && rss_feed));
     if atom_feed {
