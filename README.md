@@ -7,7 +7,7 @@ Typically, RSS feed items and Atom feed entries have associated URLs.
 `feed2urls` reads a feed from standard input and writes these URLs to standard output.
 
 `feed2urls` is very simple (less than 150 lines of code) and only depends on the [`roxmltree`](https://crates.io/crates/roxmltree) crate.
-I wrote it to be used in conjunction with [`futter`](https://codeberg.org/darkfire/futter).
+I wrote it to be used in conjunction with [`futter`](https://github.com/darkfireZZ/futter).
 
 ## Usage
 
